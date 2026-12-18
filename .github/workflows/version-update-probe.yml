@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Dependabot workflow lock maintenance probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checkout:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.0
+        with:
+          persist-credentials: false
